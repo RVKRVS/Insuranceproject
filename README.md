@@ -1,4 +1,4 @@
-# 🚗 Insurance Cost Prediction Using Machine Learning
+#  Insurance Cost Prediction Using Machine Learning
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" />
